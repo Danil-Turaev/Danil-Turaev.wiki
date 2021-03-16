@@ -1,1 +1,1 @@
-Welcome to the Danil-Turaev wiki!
+1. [Задание 1](https://github.com/Danil-Turaev/Danil-Turaev/wiki/Задание-1)
