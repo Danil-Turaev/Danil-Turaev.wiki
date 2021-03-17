@@ -4,3 +4,4 @@
 *  [Задание 4](https://github.com/Danil-Turaev/Danil-Turaev/wiki/Задание-4)
 *  [Вредоносное ПО](https://cloud.mail.ru/public/sP3N/W594uLWHt)
 *  [Внедрение и поддержка КС](https://cloud.mail.ru/public/ccL6/9ehiQ7Eac)
+*  [Курсовая Работа](https://cloud.mail.ru/public/LbYD/rgjn9njr1)
